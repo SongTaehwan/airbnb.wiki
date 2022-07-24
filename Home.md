@@ -4,3 +4,6 @@
 ### 앱 네비게이션 흐름
 ![airbnb app flow](https://user-images.githubusercontent.com/42037023/180644503-f62c4b6f-15d7-4cfe-a9c6-84bd0bee1686.png)
 
+### MVVM 구조
+![mvvm](https://user-images.githubusercontent.com/42037023/180644594-7a2982c8-1bb0-4cef-b337-25a1f9bb8860.png)
+
